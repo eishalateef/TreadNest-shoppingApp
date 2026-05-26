@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AboutUs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AddCategoriesSubcategories.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AddLocation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AddNewProducts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminCategoriesSubcategories.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminOrders.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminProducts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminStoreLocations.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Cart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CartProduct.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="CheckOrderDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CheckOrders.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CheckOutForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ContactUs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DeleteCategoriesSubcategories.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DeleteLocation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DeleteProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="HomePage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NewCustomer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PrivacyPolicy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ProductCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="ProductDetail.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="ProductDetailForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ReturnExchangePolicy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Search.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="StoreLocator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TermsConditions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UpdateLocation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UpdateProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

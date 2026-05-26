@@ -1,0 +1,219 @@
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\APPROJECT.exe
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\APPROJECT.deps.json
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\APPROJECT.runtimeconfig.json
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\APPROJECT.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\APPROJECT.pdb
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\GMap.NET.Core.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\GMap.NET.WindowsForms.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\linux-x64\native\netstandard2.0\SQLite.Interop.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\osx-x64\native\netstandard2.0\SQLite.Interop.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x64\native\netstandard2.0\SQLite.Interop.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x86\native\netstandard2.0\SQLite.Interop.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.xml
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.xml
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.xml
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.csproj.AssemblyReference.cache
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT..resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AboutUs.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AddCategoriesSubcategories.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AddLocation.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AddNewProducts.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AdminCategoriesSubcategories.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AdminOrders.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AdminPage.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AdminProducts.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AdminStoreLocations.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.Cart.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.CartProduct.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.CheckOrderDetail.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.CheckOrders.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.CheckOutForm.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.ContactUs.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.DeleteCategoriesSubcategories.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.DeleteLocation.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.DeleteProduct.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.HomePage.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.Login.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.NewCustomer.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.PrivacyPolicy.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.ProductCard.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.ProductDetail.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.ProductDetailForm.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.Properties.Resources.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.ReturnExchangePolicy.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.Search.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.StoreLocator.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.TermsConditions.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.UpdateLocation.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.UpdateProduct.resources
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.csproj.GenerateResource.cache
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AssemblyInfoInputs.cache
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AssemblyInfo.cs
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.csproj.CoreCompileInputs.cache
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.csproj.Up2Date
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\refint\APPROJECT.dll
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.pdb
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.genruntimeconfig.cache
+C:\Users\imeis\source\repos\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\ref\APPROJECT.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\APPROJECT.exe
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\APPROJECT.deps.json
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\APPROJECT.runtimeconfig.json
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\APPROJECT.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\APPROJECT.pdb
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\GMap.NET.Core.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\GMap.NET.WindowsForms.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\linux-x64\native\netstandard2.0\SQLite.Interop.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\osx-x64\native\netstandard2.0\SQLite.Interop.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x64\native\netstandard2.0\SQLite.Interop.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x86\native\netstandard2.0\SQLite.Interop.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.xml
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.xml
+D:\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.xml
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.csproj.AssemblyReference.cache
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT..resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AboutUs.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AddCategoriesSubcategories.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AddLocation.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AddNewProducts.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AdminCategoriesSubcategories.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AdminOrders.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AdminPage.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AdminProducts.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AdminStoreLocations.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.Cart.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.CartProduct.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.CheckOrderDetail.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.CheckOrders.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.CheckOutForm.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.ContactUs.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.DeleteCategoriesSubcategories.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.DeleteLocation.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.DeleteProduct.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.HomePage.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.Login.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.NewCustomer.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.PrivacyPolicy.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.ProductCard.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.ProductDetail.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.ProductDetailForm.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.Properties.Resources.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.ReturnExchangePolicy.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.Search.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.StoreLocator.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.TermsConditions.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.UpdateLocation.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.UpdateProduct.resources
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.csproj.GenerateResource.cache
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.GeneratedMSBuildEditorConfig.editorconfig
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AssemblyInfoInputs.cache
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AssemblyInfo.cs
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.csproj.CoreCompileInputs.cache
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.csproj.Up2Date
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.dll
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\refint\APPROJECT.dll
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.pdb
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.genruntimeconfig.cache
+D:\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\ref\APPROJECT.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\APPROJECT.exe
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\APPROJECT.deps.json
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\APPROJECT.runtimeconfig.json
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\APPROJECT.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\APPROJECT.pdb
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\GMap.NET.Core.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\GMap.NET.WindowsForms.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\linux-x64\native\netstandard2.0\SQLite.Interop.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\osx-x64\native\netstandard2.0\SQLite.Interop.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x64\native\netstandard2.0\SQLite.Interop.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\runtimes\win-x86\native\netstandard2.0\SQLite.Interop.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.xml
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.xml
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.xml
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.csproj.AssemblyReference.cache
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT..resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AboutUs.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AddCategoriesSubcategories.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AddLocation.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AddNewProducts.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AdminCategoriesSubcategories.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AdminOrders.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AdminPage.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AdminProducts.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AdminStoreLocations.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.Cart.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.CartProduct.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.CheckOrderDetail.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.CheckOrders.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.CheckOutForm.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.ContactUs.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.DeleteCategoriesSubcategories.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.DeleteLocation.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.DeleteProduct.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.HomePage.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.Login.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.NewCustomer.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.PrivacyPolicy.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.ProductCard.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.ProductDetail.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.ProductDetailForm.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.Properties.Resources.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.ReturnExchangePolicy.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.Search.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.StoreLocator.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.TermsConditions.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.UpdateLocation.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.UpdateProduct.resources
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.csproj.GenerateResource.cache
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.GeneratedMSBuildEditorConfig.editorconfig
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AssemblyInfoInputs.cache
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.AssemblyInfo.cs
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.csproj.CoreCompileInputs.cache
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.csproj.Up2Date
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\refint\APPROJECT.dll
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.pdb
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\APPROJECT.genruntimeconfig.cache
+D:\protfolio\projects\ap project\APPROJECT\APPROJECT\obj\Debug\net8.0-windows\ref\APPROJECT.dll

@@ -1,0 +1,4 @@
+C:\Users\imeis\source\repos\APPROJECT\StoreLocation.cs\obj\Debug\net8.0\StoreLocation.cs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\imeis\source\repos\APPROJECT\StoreLocation.cs\obj\Debug\net8.0\StoreLocation.cs.AssemblyInfoInputs.cache
+C:\Users\imeis\source\repos\APPROJECT\StoreLocation.cs\obj\Debug\net8.0\StoreLocation.cs.AssemblyInfo.cs
+C:\Users\imeis\source\repos\APPROJECT\StoreLocation.cs\obj\Debug\net8.0\StoreLocation.cs.csproj.CoreCompileInputs.cache
